@@ -1,0 +1,5 @@
+{
+  "name": "LeetFlip - AI Coding Cards",
+  "description": "Master LeetCode Hot 100 coding interview questions using an interactive flashcard system powered by Gemini. Features hints, solutions, and 3D card flipping.",
+  "requestFramePermissions": []
+}
